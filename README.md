@@ -1,4 +1,4 @@
-# Atlas - Kubernetes Cluster Dashboard ( READ ONLY )
+# Atlas - Kubernetes Cluster Dashboard
 
 **Atlas** is a fast, lightweight, read-only Kubernetes monitoring dashboard for SREs and developers. Named after the Titan who holds up the celestial sphere, Atlas provides a comprehensive view of your entire Kubernetes infrastructure.
 
